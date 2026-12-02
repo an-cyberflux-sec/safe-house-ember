@@ -98,7 +98,7 @@ Live verifier: `POST https://api.meta.ai/v1/responses`, model
 
 ## Demo video
 
-3-minute demo video: [LINK — YouTube, added after recording].
+3-minute demo video: https://youtu.be/s7L2GnzQQoM.
 
 ## What this build does NOT do (honest limits)
 
